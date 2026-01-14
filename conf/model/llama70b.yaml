@@ -1,0 +1,5 @@
+name: "llama70b"
+model_path: "/scratch/gpfs/HENDERSON/transformer_cache/Llama-3.3-70B-Instruct"
+model_name: "llama70b"
+model_type: "vllm"
+num_gpus: 4

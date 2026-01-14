@@ -1,0 +1,4 @@
+name: "gemini_judge"
+model_path: "gemini"
+model_name: "gemini_2.5_pro"
+model_type: "gemini"

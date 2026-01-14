@@ -1,0 +1,5 @@
+# Configuration for CSV datasets
+type: csv
+file_path: data/inputs/hud_regulations_final.csv
+input_column: "Text"
+id_column: "regulation_id"

@@ -1,0 +1,13 @@
+output_dir: data/outputs/hud_gpt5.csv
+model:
+  name: gemini_judge
+  model_path: gemini
+  model_name: gemini_2.5_pro
+  model_type: gemini
+prompt:
+  prompt_file: prompts/regulation_classification_baseline.yaml
+dataset:
+  type: csv
+  file_path: data/inputs/gpt5_baseline.csv
+  input_column: Text
+  id_column: regulation_id

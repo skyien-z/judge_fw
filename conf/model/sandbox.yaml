@@ -1,0 +1,4 @@
+name: "sandbox_judge"
+model_path: "sandbox"
+model_name: "gpt5"
+model_type: "sandbox"

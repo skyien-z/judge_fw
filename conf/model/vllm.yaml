@@ -1,0 +1,5 @@
+name: "vllm_judge"
+model_path: "/scratch/gpfs/HENDERSON/transformer_cache/Qwen3-32B"
+model_name: "qwen3"
+model_type: "vllm"
+num_gpus: 2

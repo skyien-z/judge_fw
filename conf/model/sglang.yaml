@@ -1,0 +1,5 @@
+name: "gptoss_judge"
+model_path: "/scratch/gpfs/HENDERSON/kz9921/transformer_cache/gpt-oss-120b"
+model_name: "gptoss-120b"
+model_type: "sglang"
+num_gpus: 2

@@ -1,0 +1,141 @@
+submitit INFO (2026-01-14 02:19:21,246) - Starting with JobEnvironment(job_id=3824894, hostname=della-k13g2, local_rank=0(1), node=0(1), global_rank=0(1))
+submitit INFO (2026-01-14 02:19:21,246) - Loading pickle: /scratch/gpfs/HENDERSON/kz9921/policy_judge_fw/multirun/2026-01-14/02-19-16/.submitit/3824894/3824894_submitted.pkl
+Running judge: llama70b
+{'name': 'llama70b', 'model_path': '/scratch/gpfs/HENDERSON/transformer_cache/Llama-3.3-70B-Instruct', 'model_name': 'llama70b', 'model_type': 'vllm', 'num_gpus': 4}
+INFO 01-14 02:20:02 [__init__.py:216] Automatically detected platform cuda.
+INFO 01-14 02:20:16 [utils.py:233] non-default args: {'max_model_len': 32768, 'tensor_parallel_size': 4, 'disable_log_stats': True, 'model': '/scratch/gpfs/HENDERSON/transformer_cache/Llama-3.3-70B-Instruct'}
+INFO 01-14 02:20:16 [model.py:547] Resolved architecture: LlamaForCausalLM
+INFO 01-14 02:20:17 [model.py:1510] Using max model len 32768
+INFO 01-14 02:20:19 [scheduler.py:205] Chunked prefill is enabled with max_num_batched_tokens=16384.
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m INFO 01-14 02:20:19 [core.py:644] Waiting for init message from front-end.
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m INFO 01-14 02:20:19 [core.py:77] Initializing a V1 LLM engine (v0.11.0) with config: model='/scratch/gpfs/HENDERSON/transformer_cache/Llama-3.3-70B-Instruct', speculative_config=None, tokenizer='/scratch/gpfs/HENDERSON/transformer_cache/Llama-3.3-70B-Instruct', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.bfloat16, max_seq_len=32768, download_dir=None, load_format=auto, tensor_parallel_size=4, pipeline_parallel_size=1, data_parallel_size=1, disable_custom_all_reduce=False, quantization=None, enforce_eager=False, kv_cache_dtype=auto, device_config=cuda, structured_outputs_config=StructuredOutputsConfig(backend='auto', disable_fallback=False, disable_any_whitespace=False, disable_additional_properties=False, reasoning_parser=''), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None), seed=0, served_model_name=/scratch/gpfs/HENDERSON/transformer_cache/Llama-3.3-70B-Instruct, enable_prefix_caching=True, chunked_prefill_enabled=True, pooler_config=None, compilation_config={"level":3,"debug_dump_path":"","cache_dir":"","backend":"","custom_ops":[],"splitting_ops":["vllm.unified_attention","vllm.unified_attention_with_output","vllm.mamba_mixer2","vllm.mamba_mixer","vllm.short_conv","vllm.linear_attention","vllm.plamo2_mamba_mixer","vllm.gdn_attention","vllm.sparse_attn_indexer"],"use_inductor":true,"compile_sizes":[],"inductor_compile_config":{"enable_auto_functionalized_v2":false},"inductor_passes":{},"cudagraph_mode":[2,1],"use_cudagraph":true,"cudagraph_num_of_warmups":1,"cudagraph_capture_sizes":[512,504,496,488,480,472,464,456,448,440,432,424,416,408,400,392,384,376,368,360,352,344,336,328,320,312,304,296,288,280,272,264,256,248,240,232,224,216,208,200,192,184,176,168,160,152,144,136,128,120,112,104,96,88,80,72,64,56,48,40,32,24,16,8,4,2,1],"cudagraph_copy_inputs":false,"full_cuda_graph":false,"use_inductor_graph_partition":false,"pass_config":{},"max_capture_size":512,"local_cache_dir":null}
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m INFO 01-14 02:20:19 [shm_broadcast.py:289] vLLM message queue communication handle: Handle(local_reader_ranks=[0, 1, 2, 3], buffer_handle=(4, 16777216, 10, 'psm_2ee64fc7'), local_subscribe_addr='ipc:///tmp/b5a721e9-cb22-472a-b155-3ad433c96937', remote_subscribe_addr=None, remote_addr_ipv6=False)
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m INFO 01-14 02:20:38 [shm_broadcast.py:289] vLLM message queue communication handle: Handle(local_reader_ranks=[0], buffer_handle=(1, 10485760, 10, 'psm_bcabbb81'), local_subscribe_addr='ipc:///tmp/42adbdd3-af79-4fab-95e5-60e356e305d1', remote_subscribe_addr=None, remote_addr_ipv6=False)
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m INFO 01-14 02:20:38 [shm_broadcast.py:289] vLLM message queue communication handle: Handle(local_reader_ranks=[0], buffer_handle=(1, 10485760, 10, 'psm_06f63cbe'), local_subscribe_addr='ipc:///tmp/444fb123-e9be-4b76-ad3e-2fff07f41d8f', remote_subscribe_addr=None, remote_addr_ipv6=False)
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m INFO 01-14 02:20:38 [shm_broadcast.py:289] vLLM message queue communication handle: Handle(local_reader_ranks=[0], buffer_handle=(1, 10485760, 10, 'psm_1c659016'), local_subscribe_addr='ipc:///tmp/686966ce-ead4-47b0-a722-5aa32268c69d', remote_subscribe_addr=None, remote_addr_ipv6=False)
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m INFO 01-14 02:20:38 [shm_broadcast.py:289] vLLM message queue communication handle: Handle(local_reader_ranks=[0], buffer_handle=(1, 10485760, 10, 'psm_e307e012'), local_subscribe_addr='ipc:///tmp/7e531fc8-1fb3-4557-b83f-97191287ce34', remote_subscribe_addr=None, remote_addr_ipv6=False)
+[Gloo] Rank 1 is connected to 3 peer ranks. Expected number of connected peer ranks is : 3
+[Gloo] Rank 3 is connected to 3 peer ranks. Expected number of connected peer ranks is : 3
+[Gloo] Rank 2 is connected to 3 peer ranks. Expected number of connected peer ranks is : 3
+[Gloo] Rank 0 is connected to 3 peer ranks. Expected number of connected peer ranks is : 3
+[Gloo] Rank 3 is connected to 3 peer ranks. Expected number of connected peer ranks is : 3
+[Gloo] Rank 1 is connected to 3 peer ranks. Expected number of connected peer ranks is : 3
+[Gloo] Rank 2 is connected to 3 peer ranks. Expected number of connected peer ranks is : 3
+[Gloo] Rank 0 is connected to 3 peer ranks. Expected number of connected peer ranks is : 3
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m INFO 01-14 02:20:39 [__init__.py:1384] Found nccl from library libnccl.so.2
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m INFO 01-14 02:20:39 [pynccl.py:103] vLLM is using nccl==2.27.3
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m INFO 01-14 02:20:39 [__init__.py:1384] Found nccl from library libnccl.so.2
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m INFO 01-14 02:20:39 [pynccl.py:103] vLLM is using nccl==2.27.3
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m INFO 01-14 02:20:39 [__init__.py:1384] Found nccl from library libnccl.so.2
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m INFO 01-14 02:20:39 [pynccl.py:103] vLLM is using nccl==2.27.3
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m INFO 01-14 02:20:39 [__init__.py:1384] Found nccl from library libnccl.so.2
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m INFO 01-14 02:20:39 [pynccl.py:103] vLLM is using nccl==2.27.3
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m INFO 01-14 02:20:42 [custom_all_reduce.py:35] Skipping P2P check and trusting the driver's P2P report.
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m INFO 01-14 02:20:42 [custom_all_reduce.py:35] Skipping P2P check and trusting the driver's P2P report.
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m INFO 01-14 02:20:42 [custom_all_reduce.py:35] Skipping P2P check and trusting the driver's P2P report.
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m INFO 01-14 02:20:42 [custom_all_reduce.py:35] Skipping P2P check and trusting the driver's P2P report.
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m INFO 01-14 02:20:42 [shm_broadcast.py:289] vLLM message queue communication handle: Handle(local_reader_ranks=[1, 2, 3], buffer_handle=(3, 4194304, 6, 'psm_9d1820f2'), local_subscribe_addr='ipc:///tmp/466798c8-a59f-45e3-b619-09d634042ae3', remote_subscribe_addr=None, remote_addr_ipv6=False)
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 3 is connected to 3 peer ranks. Expected number of connected peer ranks is : 3
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m INFO 01-14 02:20:42 [__init__.py:1384] Found nccl from library libnccl.so.2
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m INFO 01-14 02:20:42 [pynccl.py:103] vLLM is using nccl==2.27.3
+[Gloo] Rank 0 is connected to 3 peer ranks. Expected number of connected peer ranks is : 3
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m INFO 01-14 02:20:42 [__init__.py:1384] Found nccl from library libnccl.so.2
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m INFO 01-14 02:20:42 [pynccl.py:103] vLLM is using nccl==2.27.3
+[Gloo] Rank 1 is connected to 3 peer ranks. Expected number of connected peer ranks is : 3
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m INFO 01-14 02:20:42 [__init__.py:1384] Found nccl from library libnccl.so.2
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m INFO 01-14 02:20:42 [pynccl.py:103] vLLM is using nccl==2.27.3
+[Gloo] Rank 2 is connected to 3 peer ranks. Expected number of connected peer ranks is : 3
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m INFO 01-14 02:20:42 [__init__.py:1384] Found nccl from library libnccl.so.2
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m INFO 01-14 02:20:42 [pynccl.py:103] vLLM is using nccl==2.27.3
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m INFO 01-14 02:20:43 [parallel_state.py:1208] rank 0 in world size 4 is assigned as DP rank 0, PP rank 0, TP rank 0, EP rank 0
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m INFO 01-14 02:20:43 [parallel_state.py:1208] rank 3 in world size 4 is assigned as DP rank 0, PP rank 0, TP rank 3, EP rank 3
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m INFO 01-14 02:20:43 [parallel_state.py:1208] rank 1 in world size 4 is assigned as DP rank 0, PP rank 0, TP rank 1, EP rank 1
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m INFO 01-14 02:20:43 [parallel_state.py:1208] rank 2 in world size 4 is assigned as DP rank 0, PP rank 0, TP rank 2, EP rank 2
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m WARNING 01-14 02:20:45 [topk_topp_sampler.py:66] FlashInfer is not available. Falling back to the PyTorch-native implementation of top-p & top-k sampling. For the best performance, please install FlashInfer.
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m WARNING 01-14 02:20:45 [topk_topp_sampler.py:66] FlashInfer is not available. Falling back to the PyTorch-native implementation of top-p & top-k sampling. For the best performance, please install FlashInfer.
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m WARNING 01-14 02:20:45 [topk_topp_sampler.py:66] FlashInfer is not available. Falling back to the PyTorch-native implementation of top-p & top-k sampling. For the best performance, please install FlashInfer.
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m WARNING 01-14 02:20:45 [topk_topp_sampler.py:66] FlashInfer is not available. Falling back to the PyTorch-native implementation of top-p & top-k sampling. For the best performance, please install FlashInfer.
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m [1;36m(Worker_TP2 pid=2553235)[0;0m INFO 01-14 02:20:45 [gpu_model_runner.py:2602] Starting to load model /scratch/gpfs/HENDERSON/transformer_cache/Llama-3.3-70B-Instruct...
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m [1;36m(Worker_TP3 pid=2553237)[0;0m INFO 01-14 02:20:45 [gpu_model_runner.py:2602] Starting to load model /scratch/gpfs/HENDERSON/transformer_cache/Llama-3.3-70B-Instruct...
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m [1;36m(Worker_TP1 pid=2553234)[0;0m INFO 01-14 02:20:45 [gpu_model_runner.py:2602] Starting to load model /scratch/gpfs/HENDERSON/transformer_cache/Llama-3.3-70B-Instruct...
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m [1;36m(Worker_TP0 pid=2553232)[0;0m INFO 01-14 02:20:45 [gpu_model_runner.py:2602] Starting to load model /scratch/gpfs/HENDERSON/transformer_cache/Llama-3.3-70B-Instruct...
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m [1;36m(Worker_TP1 pid=2553234)[0;0m INFO 01-14 02:20:46 [gpu_model_runner.py:2634] Loading model from scratch...
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m [1;36m(Worker_TP0 pid=2553232)[0;0m INFO 01-14 02:20:46 [gpu_model_runner.py:2634] Loading model from scratch...
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m [1;36m(Worker_TP3 pid=2553237)[0;0m INFO 01-14 02:20:46 [gpu_model_runner.py:2634] Loading model from scratch...
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m [1;36m(Worker_TP2 pid=2553235)[0;0m INFO 01-14 02:20:46 [gpu_model_runner.py:2634] Loading model from scratch...
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m [1;36m(Worker_TP2 pid=2553235)[0;0m INFO 01-14 02:20:47 [cuda.py:366] Using Flash Attention backend on V1 engine.
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m [1;36m(Worker_TP0 pid=2553232)[0;0m INFO 01-14 02:20:47 [cuda.py:366] Using Flash Attention backend on V1 engine.
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m [1;36m(Worker_TP1 pid=2553234)[0;0m INFO 01-14 02:20:47 [cuda.py:366] Using Flash Attention backend on V1 engine.
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m [1;36m(Worker_TP3 pid=2553237)[0;0m INFO 01-14 02:20:47 [cuda.py:366] Using Flash Attention backend on V1 engine.
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m [1;36m(Worker_TP0 pid=2553232)[0;0m INFO 01-14 02:25:53 [default_loader.py:267] Loading weights took 305.27 seconds
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m [1;36m(Worker_TP1 pid=2553234)[0;0m INFO 01-14 02:25:53 [default_loader.py:267] Loading weights took 305.44 seconds
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m [1;36m(Worker_TP2 pid=2553235)[0;0m INFO 01-14 02:25:54 [default_loader.py:267] Loading weights took 305.51 seconds
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m [1;36m(Worker_TP3 pid=2553237)[0;0m INFO 01-14 02:25:54 [default_loader.py:267] Loading weights took 305.54 seconds
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m [1;36m(Worker_TP0 pid=2553232)[0;0m INFO 01-14 02:25:55 [gpu_model_runner.py:2653] Model loading took 32.8894 GiB and 307.096909 seconds
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m [1;36m(Worker_TP1 pid=2553234)[0;0m INFO 01-14 02:25:56 [gpu_model_runner.py:2653] Model loading took 32.8894 GiB and 307.300896 seconds
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m [1;36m(Worker_TP2 pid=2553235)[0;0m INFO 01-14 02:25:56 [gpu_model_runner.py:2653] Model loading took 32.8894 GiB and 307.281825 seconds
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m [1;36m(Worker_TP3 pid=2553237)[0;0m INFO 01-14 02:25:56 [gpu_model_runner.py:2653] Model loading took 32.8894 GiB and 307.319271 seconds
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m [1;36m(Worker_TP1 pid=2553234)[0;0m INFO 01-14 02:26:54 [backends.py:548] Using cache directory: /home/kz9921/.cache/vllm/torch_compile_cache/b0216dd978/rank_1_0/backbone for vLLM's torch.compile
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m [1;36m(Worker_TP0 pid=2553232)[0;0m INFO 01-14 02:26:54 [backends.py:548] Using cache directory: /home/kz9921/.cache/vllm/torch_compile_cache/b0216dd978/rank_0_0/backbone for vLLM's torch.compile
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m [1;36m(Worker_TP1 pid=2553234)[0;0m INFO 01-14 02:26:54 [backends.py:559] Dynamo bytecode transform time: 57.52 s
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m [1;36m(Worker_TP2 pid=2553235)[0;0m INFO 01-14 02:26:54 [backends.py:548] Using cache directory: /home/kz9921/.cache/vllm/torch_compile_cache/b0216dd978/rank_2_0/backbone for vLLM's torch.compile
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m [1;36m(Worker_TP3 pid=2553237)[0;0m INFO 01-14 02:26:54 [backends.py:548] Using cache directory: /home/kz9921/.cache/vllm/torch_compile_cache/b0216dd978/rank_3_0/backbone for vLLM's torch.compile
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m [1;36m(Worker_TP0 pid=2553232)[0;0m INFO 01-14 02:26:54 [backends.py:559] Dynamo bytecode transform time: 57.52 s
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m [1;36m(Worker_TP3 pid=2553237)[0;0m INFO 01-14 02:26:54 [backends.py:559] Dynamo bytecode transform time: 57.53 s
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m [1;36m(Worker_TP2 pid=2553235)[0;0m INFO 01-14 02:26:54 [backends.py:559] Dynamo bytecode transform time: 57.53 s
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m INFO 01-14 02:26:56 [shm_broadcast.py:466] No available shared memory broadcast block found in 60 seconds. This typically happens when some processes are hanging or doing some time-consuming work (e.g. compilation).
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m [1;36m(Worker_TP2 pid=2553235)[0;0m [1;36m(EngineCore_DP0 pid=2553226)[0;0m [1;36m(Worker_TP0 pid=2553232)[0;0m INFO 01-14 02:27:10 [backends.py:197] Cache the graph for dynamic shape for later use
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m [1;36m(Worker_TP1 pid=2553234)[0;0m INFO 01-14 02:27:10 [backends.py:197] Cache the graph for dynamic shape for later use
+INFO 01-14 02:27:10 [backends.py:197] Cache the graph for dynamic shape for later use
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m [1;36m(Worker_TP3 pid=2553237)[0;0m INFO 01-14 02:27:10 [backends.py:197] Cache the graph for dynamic shape for later use
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m INFO 01-14 02:27:56 [shm_broadcast.py:466] No available shared memory broadcast block found in 60 seconds. This typically happens when some processes are hanging or doing some time-consuming work (e.g. compilation).
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m INFO 01-14 02:28:56 [shm_broadcast.py:466] No available shared memory broadcast block found in 60 seconds. This typically happens when some processes are hanging or doing some time-consuming work (e.g. compilation).
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m [1;36m(Worker_TP1 pid=2553234)[0;0m INFO 01-14 02:29:44 [backends.py:218] Compiling a graph for dynamic shape takes 166.23 s
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m [1;36m(Worker_TP2 pid=2553235)[0;0m INFO 01-14 02:29:44 [backends.py:218] Compiling a graph for dynamic shape takes 166.24 s
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m [1;36m(Worker_TP0 pid=2553232)[0;0m INFO 01-14 02:29:44 [backends.py:218] Compiling a graph for dynamic shape takes 166.31 s
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m [1;36m(Worker_TP3 pid=2553237)[0;0m INFO 01-14 02:29:44 [backends.py:218] Compiling a graph for dynamic shape takes 166.99 s
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m INFO 01-14 02:29:56 [shm_broadcast.py:466] No available shared memory broadcast block found in 60 seconds. This typically happens when some processes are hanging or doing some time-consuming work (e.g. compilation).
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m [1;36m(Worker_TP1 pid=2553234)[0;0m INFO 01-14 02:30:26 [monitor.py:34] torch.compile takes 223.75 s in total
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m [1;36m(Worker_TP2 pid=2553235)[0;0m INFO 01-14 02:30:26 [monitor.py:34] torch.compile takes 223.76 s in total
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m [1;36m(Worker_TP3 pid=2553237)[0;0m INFO 01-14 02:30:26 [monitor.py:34] torch.compile takes 224.52 s in total
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m [1;36m(Worker_TP0 pid=2553232)[0;0m INFO 01-14 02:30:26 [monitor.py:34] torch.compile takes 223.84 s in total
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m [1;36m(Worker_TP3 pid=2553237)[0;0m INFO 01-14 02:30:33 [gpu_worker.py:298] Available KV cache memory: 32.75 GiB
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m [1;36m(Worker_TP0 pid=2553232)[0;0m INFO 01-14 02:30:33 [gpu_worker.py:298] Available KV cache memory: 32.75 GiB
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m [1;36m(Worker_TP2 pid=2553235)[0;0m INFO 01-14 02:30:33 [gpu_worker.py:298] Available KV cache memory: 32.75 GiB
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m [1;36m(Worker_TP1 pid=2553234)[0;0m INFO 01-14 02:30:33 [gpu_worker.py:298] Available KV cache memory: 32.75 GiB
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m INFO 01-14 02:30:35 [kv_cache_utils.py:1087] GPU KV cache size: 429,200 tokens
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m INFO 01-14 02:30:35 [kv_cache_utils.py:1091] Maximum concurrency for 32,768 tokens per request: 13.10x
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m INFO 01-14 02:30:35 [kv_cache_utils.py:1087] GPU KV cache size: 429,200 tokens
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m INFO 01-14 02:30:35 [kv_cache_utils.py:1091] Maximum concurrency for 32,768 tokens per request: 13.10x
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m INFO 01-14 02:30:35 [kv_cache_utils.py:1087] GPU KV cache size: 429,200 tokens
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m INFO 01-14 02:30:35 [kv_cache_utils.py:1091] Maximum concurrency for 32,768 tokens per request: 13.10x
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m INFO 01-14 02:30:35 [kv_cache_utils.py:1087] GPU KV cache size: 429,200 tokens
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m INFO 01-14 02:30:35 [kv_cache_utils.py:1091] Maximum concurrency for 32,768 tokens per request: 13.10x
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m INFO 01-14 02:31:35 [shm_broadcast.py:466] No available shared memory broadcast block found in 60 seconds. This typically happens when some processes are hanging or doing some time-consuming work (e.g. compilation).
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m [1;36m(Worker_TP0 pid=2553232)[0;0m INFO 01-14 02:31:45 [custom_all_reduce.py:203] Registering 21252 cuda graph addresses
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m [1;36m(Worker_TP1 pid=2553234)[0;0m INFO 01-14 02:31:45 [custom_all_reduce.py:203] Registering 21252 cuda graph addresses
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m [1;36m(Worker_TP3 pid=2553237)[0;0m INFO 01-14 02:31:45 [custom_all_reduce.py:203] Registering 21252 cuda graph addresses
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m [1;36m(Worker_TP2 pid=2553235)[0;0m INFO 01-14 02:31:45 [custom_all_reduce.py:203] Registering 21252 cuda graph addresses
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m [1;36m(Worker_TP3 pid=2553237)[0;0m INFO 01-14 02:31:49 [gpu_model_runner.py:3480] Graph capturing finished in 74 secs, took 1.32 GiB
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m [1;36m(Worker_TP2 pid=2553235)[0;0m INFO 01-14 02:31:49 [gpu_model_runner.py:3480] Graph capturing finished in 74 secs, took 1.32 GiB
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m [1;36m(Worker_TP1 pid=2553234)[0;0m INFO 01-14 02:31:49 [gpu_model_runner.py:3480] Graph capturing finished in 74 secs, took 1.32 GiB
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m [1;36m(Worker_TP0 pid=2553232)[0;0m INFO 01-14 02:31:49 [gpu_model_runner.py:3480] Graph capturing finished in 74 secs, took 1.32 GiB
+[1;36m(EngineCore_DP0 pid=2553226)[0;0m INFO 01-14 02:31:49 [core.py:210] init engine (profile, create kv cache, warmup model) took 353.59 seconds
+INFO 01-14 02:31:54 [llm.py:306] Supported_tasks: ['generate']
+Running judge llama70b with prompt regulation_classification_judge
+submitit INFO (2026-01-14 02:40:13,406) - Job completed successfully
+[2026-01-14 02:40:13,406][submitit][INFO] - Job completed successfully
+submitit INFO (2026-01-14 02:40:13,417) - Exiting after successful completion
+[2026-01-14 02:40:13,417][submitit][INFO] - Exiting after successful completion

@@ -1,0 +1,1 @@
+[2026-01-13 21:17:59,369][httpx][INFO] - HTTP Request: POST https://api-ai-sandbox.princeton.edu/openai/deployments/gpt-5/chat/completions?api-version=2024-02-01 "HTTP/1.1 401 Access Denied"

@@ -1,0 +1,14 @@
+output_dir: data/outputs/hud_gpt5.csv
+model:
+  name: llama70b
+  model_path: /scratch/gpfs/HENDERSON/transformer_cache/Llama-3.3-70B-Instruct
+  model_name: llama70b
+  model_type: vllm
+  num_gpus: 4
+prompt:
+  prompt_file: prompts/regulation_classification_baseline.yaml
+dataset:
+  type: csv
+  file_path: data/inputs/gpt5_baseline.csv
+  input_column: Text
+  id_column: regulation_id

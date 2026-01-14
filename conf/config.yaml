@@ -1,0 +1,21 @@
+defaults:
+  - _self_
+  - model: sandbox
+  - prompt: regulation_classification.yaml
+  - dataset: csv
+  - override hydra/launcher: submitit_slurm
+
+output_dir: data/outputs/hud_gpt5.csv
+
+hydra:
+  launcher:
+    timeout_min: 60
+    mem_gb: 120
+    partition: pli-c
+    gres: gpu:4
+    constraint: gpu80
+    setup:
+      - export HYDRA_FULL_ERROR=1
+      - module purge
+      - module load anaconda3/2024.6
+      - conda activate vllm_env
